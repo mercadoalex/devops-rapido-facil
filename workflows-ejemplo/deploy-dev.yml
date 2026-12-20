@@ -8,23 +8,28 @@ permissions:
   id-token: write
   contents: read
 
+defaults:
+  run:
+    working-directory: app
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment: dev
+    environment: dev   # trae las variables AWS_ROLE_ARN, S3_BUCKET, CLOUDFRONT_ID
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: npm
+          cache-dependency-path: app/package-lock.json
       - run: npm ci
       - run: npm test
       - run: npm run build
       - uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: arn:aws:iam::TU_CUENTA:role/TU_ROL_DEV
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
           aws-region: us-east-1
-      - run: aws s3 sync dist s3://TU_BUCKET_DEV --delete
-      - run: aws cloudfront create-invalidation --distribution-id TU_ID_DEV --paths "/*"
+      - run: aws s3 sync dist s3://${{ vars.S3_BUCKET }} --delete
+      - run: aws cloudfront create-invalidation --distribution-id ${{ vars.CLOUDFRONT_ID }} --paths "/*"

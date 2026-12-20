@@ -29,4 +29,9 @@ código → PR → pruebas → dev → (aprobar) → prod
 
 No dejes que la IA decida permisos de AWS sin que tú los leas.
 
+## Pláticas
+
+- [Presentación de DevOps](https://docs.google.com/presentation/d/1OvpJ89hZba-M85yd8S6tfn66c-KrmzwN6zqGcC4HCu4/edit?usp=sharing)
+- [Frontier engineering: ¿ingeniería de frontera?](https://mercadoalex.github.io/frontier-engineering/) ([código](https://github.com/mercadoalex/frontier-engineering))
+
 [Referencias](referencias.md)

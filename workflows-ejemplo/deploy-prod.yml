@@ -11,6 +11,10 @@ permissions:
   id-token: write
   contents: read
 
+defaults:
+  run:
+    working-directory: app
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -24,12 +28,13 @@ jobs:
         with:
           node-version: 20
           cache: npm
+          cache-dependency-path: app/package-lock.json
       - run: npm ci
       - run: npm test
       - run: npm run build
       - uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: arn:aws:iam::TU_CUENTA:role/TU_ROL_PROD
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
           aws-region: us-east-1
-      - run: aws s3 sync dist s3://TU_BUCKET_PROD --delete
-      - run: aws cloudfront create-invalidation --distribution-id TU_ID_PROD --paths "/*"
+      - run: aws s3 sync dist s3://${{ vars.S3_BUCKET }} --delete
+      - run: aws cloudfront create-invalidation --distribution-id ${{ vars.CLOUDFRONT_ID }} --paths "/*"
