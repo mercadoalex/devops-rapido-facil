@@ -1,0 +1,30 @@
+name: Deploy dev
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: dev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::TU_CUENTA:role/TU_ROL_DEV
+          aws-region: us-east-1
+      - run: aws s3 sync dist s3://TU_BUCKET_DEV --delete
+      - run: aws cloudfront create-invalidation --distribution-id TU_ID_DEV --paths "/*"
