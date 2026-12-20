@@ -6,6 +6,7 @@ Cada ejercicio tiene: meta, pasos y cómo saber que terminaste.
 |---|---|---|---|
 | 1 | [01](01-git-pr.md) | Git y PR | Tu PR está fusionado |
 | 1 | [02](02-aws-a-mano.md) | AWS a mano | Tu sitio abre desde CloudFront |
+| 1 o 2 | [02b](02b-terraform.md) | Terraform (complementa 02) | Dev y prod salen del mismo código |
 | 1 | [03](03-primer-pipeline.md) | Primer pipeline | El PR muestra un check verde |
 | 1 | [04](04-pruebas.md) | Lint y pruebas unitarias | Una prueba rota pone el PR en rojo |
 | 2 | [05](05-e2e.md) | Pruebas e2e | Playwright corre en el pipeline |

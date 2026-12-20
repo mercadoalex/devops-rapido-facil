@@ -4,7 +4,7 @@
 
 ## Pasos
 
-1. Repite el ejercicio 02 para crear **otro** bucket y otra distribución CloudFront. Ejemplo de nombre: `tienda-prod-tunombre`.
+1. Crea **otro** bucket y otra distribución CloudFront para prod. Si hiciste el 02b, ya existen (`terraform workspace select prod`, luego `terraform output`). Si no, repite el ejercicio 02 con el nombre `tienda-prod-tunombre`.
 2. Repite la Parte A del ejercicio 06 para crear el rol `tienda-deploy-prod`. Cambia dos cosas:
    - En el trust: `...:environment:prod`
    - En los permisos: el bucket y la distribución de prod.

@@ -1,0 +1,21 @@
+name: Terraform check
+
+on:
+  pull_request:
+    paths: ['terraform/**']
+
+defaults:
+  run:
+    working-directory: terraform
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+      # Estos pasos no tocan AWS: no necesitan credenciales.
+      - run: terraform fmt -check -recursive
+      - run: terraform init -backend=false
+      - run: terraform validate
