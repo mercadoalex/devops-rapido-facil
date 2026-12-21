@@ -19,3 +19,23 @@ title: Referencias
 | Playwright | [playwright.dev](https://playwright.dev) |
 | ESLint | [eslint.org](https://eslint.org) |
 | GitHub Pages | [docs.github.com/pages](https://docs.github.com/pages) |
+| CI/CD, qué es | [Qué es CI/CD (GitHub)](https://github.com/resources/articles/devops/ci-cd) |
+| Git | [Pro Git en español](https://git-scm.com/book/es/v2) |
+
+## Monitoreo y observabilidad
+
+Lo que sigue después de publicar: saber si la app está sana.
+
+| Lectura | Para quién |
+|---|---|
+| [Observability primer (OpenTelemetry)](https://opentelemetry.io/docs/concepts/observability-primer/) | Empezar aquí. Explica qué es observabilidad, logs, métricas, trazas, SLI y SLO |
+| [Monitoring Distributed Systems (Google SRE Book)](https://sre.google/sre-book/monitoring-distributed-systems/) | Lectura siguiente. Qué vigilar y cuándo avisar a una persona |
+
+| Palabra | Significado simple |
+|---|---|
+| Monitoreo | Mirar números conocidos y avisar si pasan un límite |
+| Observabilidad | Poder preguntar "¿por qué pasa esto?" aun si nunca lo viste |
+| Log | Un mensaje con fecha que deja la app |
+| Métrica | Un número en el tiempo: errores por minuto, latencia |
+| Traza | El recorrido de una petición por varios servicios |
+| SLO | La meta de calidad: "99% de las páginas cargan en menos de 2 s" |

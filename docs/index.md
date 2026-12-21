@@ -32,6 +32,7 @@ No dejes que la IA decida permisos de AWS sin que tú los leas.
 
 <div class="grid">
 <a class="card" href="https://docs.google.com/presentation/d/1OvpJ89hZba-M85yd8S6tfn66c-KrmzwN6zqGcC4HCu4/edit?usp=sharing"><small>PRESENTACIÓN</small><h3>DevOps</h3><p>Las diapositivas de la plática.</p></a>
+<a class="card" href="https://www.youtube.com/watch?v=8HVVT99FoNc"><small>VIDEO · XTREMEAI CONFERENCE</small><h3>The Socratic Method in AI</h3><p>A Tale from the Trenches. Plática de Alejandro Mercado en YouTube.</p></a>
 <a class="card" href="https://mercadoalex.github.io/frontier-engineering/"><small>PLÁTICA</small><h3>Frontier engineering</h3><p>¿Ingeniería de frontera? ¿Es lo mismo que un Forward Deployed Engineer?</p></a>
 </div>
 
