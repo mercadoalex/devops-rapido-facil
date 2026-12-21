@@ -28,6 +28,39 @@ Un pipeline es un archivo de texto (YAML) que dice qué hacer cada vez que pasa 
 | `npm test` | Corre pruebas unitarias |
 | `npm run build` | Construye la app |
 
+## Continuous Delivery contra Continuous Deployment
+
+Las dos se abrevian CD y se confunden mucho. La diferencia es **quién da el último paso hacia producción**.
+
+| | Continuous Delivery (entrega continua) | Continuous Deployment (despliegue continuo) |
+|---|---|---|
+| Cambio listo para publicar | Sí, siempre | Sí, siempre |
+| Quién publica en prod | **Una persona** aprueba o presiona el botón | **Nadie**: se publica solo si pasan las pruebas |
+| Riesgo | Menor: hay una revisión humana | Mayor: todo depende de las pruebas |
+| Requiere | Pruebas confiables | Pruebas muy confiables, monitoreo y rollback rápido |
+| Dónde se usa | Empresas reguladas, cambios delicados | Equipos con pruebas maduras y cambios pequeños y frecuentes |
+
+En una línea: en Delivery **puedes** publicar cuando quieras. En Deployment **se publica** solo.
+
+### En nuestro curso
+
+| Ambiente | Qué hacemos | Es |
+|---|---|---|
+| Dev | Cada merge a `main` publica solo | Continuous Deployment |
+| Prod | Una persona aprueba antes de publicar | Continuous Delivery |
+
+Muchas empresas hacen justo esto: despliegue continuo en los ambientes bajos y entrega continua en producción.
+
+### La CI que va antes
+
+CI (integración continua) es el paso previo: cada cambio se construye y se prueba solo. Sin CI no hay ni Delivery ni Deployment.
+
+| Sigla | Qué automatiza |
+|---|---|
+| CI | Construir y probar cada cambio |
+| CD (Delivery) | Dejar el cambio listo para publicar |
+| CD (Deployment) | Publicarlo sin intervención humana |
+
 ## `npm ci` o `npm install`
 
 `npm install` puede cambiar versiones. `npm ci` instala lo del lock, siempre igual. En pipelines usa `npm ci`.

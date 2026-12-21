@@ -22,10 +22,38 @@ Es el camino que recorre un cambio, desde tu laptop hasta los usuarios. Cada par
 | Pipeline | La cadena de pasos automáticos de arriba |
 | CI (integración continua) | Cada cambio se construye y se prueba solo |
 | CD (entrega continua) | Cada cambio queda listo para publicar |
-| Despliegue continuo | Cada cambio se publica solo, sin aprobar |
+| Despliegue continuo | Cada cambio se publica solo, sin aprobar. [Ver la diferencia con entrega continua](tema-pipeline.html#continuous-delivery-contra-continuous-deployment) |
 | Ambiente | Una copia de la app: dev para probar, prod para usuarios |
 | Rollback | Volver a una versión anterior que sí funcionaba |
 | Artefacto | El resultado del build (la carpeta `dist`) |
+
+## Aviso: aquí solo vemos dos ambientes
+
+En el curso usamos **dev** y **prod** para simplificar. En la vida real lo común es tener **al menos tres**, y a veces cuatro o cinco. Cuántos y cómo se llaman depende de cada empresa o institución.
+
+| Ambiente | Para qué sirve | Quién lo usa |
+|---|---|---|
+| Dev | Probar rápido cambios del día a día. Puede romperse | Equipo de desarrollo |
+| Test | Pruebas automáticas más pesadas | Pipeline y equipo de pruebas |
+| QA | Revisión de calidad hecha por personas | Equipo de calidad |
+| Staging (preproducción) | Copia lo más parecida posible a prod. Último ensayo | Equipo y negocio |
+| Prod | Usuarios reales | Todos |
+
+Ejemplos de combinaciones:
+
+| Tipo de organización | Ambientes típicos |
+|---|---|
+| Startup pequeña | dev, prod |
+| Empresa mediana | dev, staging, prod |
+| Empresa grande o regulada (banca, gobierno, salud) | dev, test, qa, staging, prod |
+
+Reglas que no cambian:
+
+- Mientras más cerca de prod, más control y más aprobaciones.
+- Cada ambiente tiene sus propios permisos y datos. Nunca se mezclan.
+- Un mismo cambio avanza por los ambientes en orden, sin saltarse ninguno.
+
+Lo que aprendas con dos ambientes sirve igual con cinco: solo repites el mismo patrón (un ambiente de GitHub, un rol de AWS y un bucket por cada uno).
 
 ## Cómo explicarlo (5 minutos)
 

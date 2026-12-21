@@ -39,6 +39,27 @@ Las pruebas unitarias revisan piezas sueltas. En nuestra tienda hay dos microfro
 | `npx playwright install --with-deps chromium` | La máquina limpia no trae navegador |
 | Subir `playwright-report` si falla | Para ver qué pasó |
 
+## Otras herramientas (la competencia)
+
+Playwright no es la única opción. En el curso lo usamos porque es rápido de instalar y corre bien en el pipeline, pero en tu trabajo puedes encontrar otras.
+
+| Herramienta | Idea principal | Cuándo se suele elegir |
+|---|---|---|
+| [Playwright](https://playwright.dev) | Controla Chromium, Firefox y WebKit. Espera solo a los elementos | Proyectos nuevos y pipelines |
+| [Cypress](https://www.cypress.io) | Corre dentro del navegador. Muy buena experiencia para depurar | Equipos front end que quieren ver cada paso |
+| [Selenium](https://www.selenium.dev) | El más antiguo y extendido. Funciona con muchos lenguajes | Empresas con pruebas ya hechas o equipos que no usan JavaScript |
+| [WebdriverIO](https://webdriver.io) | Para Node.js, sobre el estándar WebDriver | Quienes quieren el estándar con herramientas modernas |
+| [TestCafe](https://testcafe.io) | Para Node.js, sin controladores del navegador | Instalación sencilla |
+
+Cómo elegir:
+
+- Mira qué ya usa tu equipo. Cambiar de herramienta sin motivo cuesta más que ayuda.
+- Revisa qué navegadores necesitas probar.
+- Revisa el lenguaje del equipo.
+- Prueba la herramienta con un caso real antes de decidir.
+
+Lo que aprendes aquí sirve en cualquiera: probar como un usuario, buscar por rol o texto y no usar esperas fijas.
+
 ## Errores comunes
 
 | Síntoma | Causa probable |
