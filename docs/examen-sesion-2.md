@@ -11,6 +11,10 @@ Se aplica al final de la sesión 2, después de ver prod y rollback. Dura unos 2
 | Opción múltiple | 10 | 10 min | 1 cada una |
 | Abiertas | 3 | 15 min | 5 cada una |
 
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSe9CMyJhkTKRXRbTN4BK0QAP7CvzX-j5I-KvOr9azbICXAnUw/viewform">Contestar en el formulario de Google</a>
+
+Abajo están las mismas preguntas, por si quieres leerlas o imprimirlas.
+
 Reglas: sin buscar en internet. Puedes pedirle a una IA que te explique **después** del examen, no durante.
 
 ## Parte 1 · Opción múltiple

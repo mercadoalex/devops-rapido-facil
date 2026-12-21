@@ -14,7 +14,7 @@ Cada bloque tiene una **explicación** (para entender y para explicar a otros) y
 | 1:40–2:30 | OIDC y deploy a dev | [OIDC y dev](tema-oidc-dev.html) | [06](ejercicio-06-deploy-dev.html) | Cada merge sube a dev |
 | 2:30–2:45 | Descanso | | | |
 | 2:45–3:25 | Prod con aprobación y rollback | [Prod y rollback](tema-prod-rollback.html) | [07](ejercicio-07-prod-rollback.html) | Prod sube tras aprobar |
-| 3:25–3:50 | Evaluación final | [Examen de la sesión 2](examen-sesion-2.html) | | Sabemos qué reforzar |
+| 3:25–3:50 | Evaluación final | [Examen de la sesión 2](examen-sesion-2.html) · [Formulario](https://docs.google.com/forms/d/e/1FAIpQLSe9CMyJhkTKRXRbTN4BK0QAP7CvzX-j5I-KvOr9azbICXAnUw/viewform) | | Sabemos qué reforzar |
 | 3:50–4:00 | Cierre y limpieza | [Rompe y limpia](tema-limpieza.html) | [08](ejercicio-08-limpieza.html) | Sin recursos que cobren |
 
 ## Si falta tiempo
