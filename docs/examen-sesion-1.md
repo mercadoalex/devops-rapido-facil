@@ -11,6 +11,10 @@ Se aplica a mitad de la sesión, antes del descanso. Dura unos 25 minutos. No ha
 | Opción múltiple | 10 | 10 min | 1 cada una |
 | Abiertas | 3 | 15 min | 5 cada una |
 
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScrLVJo1Gd8thy7C08vqV7yEEv6AYD0N63Np_chdqRmLRa_Xw/viewform">Contestar en el formulario de Google</a>
+
+Abajo están las mismas preguntas, por si quieres leerlas o imprimirlas.
+
 Reglas: sin buscar en internet. Puedes pedirle a una IA que te explique **después** del examen, no durante.
 
 ## Parte 1 · Opción múltiple
