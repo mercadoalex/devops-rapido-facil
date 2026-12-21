@@ -65,9 +65,14 @@ a.card:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(79,70,229,.15
 .card ul{padding-left:18px;color:var(--muted);margin:0}
 .card p{margin:4px 0 0;color:var(--muted)}
 
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+
+@media (max-width:900px){
+  .grid.g3{grid-template-columns:1fr 1fr}
+}
 @media (max-width:700px){
   table{display:block;overflow-x:auto}
-  .grid{grid-template-columns:1fr}
+  .grid,.grid.g3{grid-template-columns:1fr}
   .hero h1{font-size:34px}
   .links a{margin-left:14px}
 }
