@@ -22,7 +22,7 @@ p code,li code,td code{background:#eef2ff;color:#3730a3;padding:2px 6px;border-r
 pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:10px;overflow-x:auto;font-size:14px;line-height:1.5}
 pre code{background:none;color:inherit;padding:0}
 
-table{border-collapse:collapse;width:100%;background:#fff;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;margin:16px 0;font-size:15px;display:block;overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:#fff;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;margin:16px 0;font-size:15px}
 th{background:#eef2ff;color:#3730a3;text-align:left;padding:10px 14px;font-size:14px}
 td{padding:10px 14px;border-top:1px solid #e2e8f0;vertical-align:top}
 tr:nth-child(even) td{background:#f8fafc}
@@ -50,6 +50,7 @@ a.card:hover{border-color:#a5b4fc;box-shadow:0 4px 14px rgba(79,70,229,.12);text
 .card p{margin:4px 0 0;color:#475569}
 
 @media (max-width:700px){
+  table{display:block;overflow-x:auto}
   .grid{grid-template-columns:1fr}
   .hero h1{font-size:34px}
   .links a{margin-left:14px}
