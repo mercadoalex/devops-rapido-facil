@@ -13,13 +13,15 @@ Cada bloque tiene una **explicación** (para entender y para explicar a otros) y
 | 1:00–1:40 | Pruebas e2e | [Playwright](tema-e2e.html) | [05](ejercicio-05-e2e.html) | Un navegador prueba tu app |
 | 1:40–2:30 | OIDC y deploy a dev | [OIDC y dev](tema-oidc-dev.html) | [06](ejercicio-06-deploy-dev.html) | Cada merge sube a dev |
 | 2:30–2:45 | Descanso | | | |
-| 2:45–3:30 | Prod con aprobación y rollback | [Prod y rollback](tema-prod-rollback.html) | [07](ejercicio-07-prod-rollback.html) | Prod sube tras aprobar |
-| 3:30–4:00 | Rompe, arregla y limpia | [Rompe y limpia](tema-limpieza.html) | [08](ejercicio-08-limpieza.html) | Sin recursos que cobren |
+| 2:45–3:25 | Prod con aprobación y rollback | [Prod y rollback](tema-prod-rollback.html) | [07](ejercicio-07-prod-rollback.html) | Prod sube tras aprobar |
+| 3:25–3:50 | Evaluación final | [Examen de la sesión 2](examen-sesion-2.html) | | Sabemos qué reforzar |
+| 3:50–4:00 | Cierre y limpieza | [Rompe y limpia](tema-limpieza.html) | [08](ejercicio-08-limpieza.html) | Sin recursos que cobren |
 
 ## Si falta tiempo
 
 1. El e2e (05) se puede dejar de tarea.
 2. Terraform (02b) se puede cambiar por repetir el 02 a mano para prod.
+3. La limpieza (08) es lo último que se recorta, porque los recursos cobran. Si no alcanza, el alumno la termina **el mismo día**.
 
 ## Workflows de la sesión
 

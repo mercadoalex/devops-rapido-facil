@@ -61,6 +61,30 @@ CI (integración continua) es el paso previo: cada cambio se construye y se prue
 | CD (Delivery) | Dejar el cambio listo para publicar |
 | CD (Deployment) | Publicarlo sin intervención humana |
 
+## Alternativas a GitHub Actions
+
+Usamos GitHub Actions porque el código ya vive en GitHub. En tu trabajo puedes encontrar otras herramientas. La idea es la misma: un archivo de texto que dice qué pasos correr.
+
+| Herramienta | Idea principal | Dónde se ve |
+|---|---|---|
+| [GitLab CI/CD](https://docs.gitlab.com/ci/) | Viene dentro de GitLab. Se configura con `.gitlab-ci.yml` | Equipos que usan GitLab |
+| [Jenkins](https://www.jenkins.io) | Servidor propio, muy flexible, con muchos plugins. Hay que mantenerlo | Empresas con años de historia y mucho código propio |
+| [CircleCI](https://circleci.com) | Servicio en la nube enfocado en CI/CD | Equipos que buscan velocidad y un servicio ya listo |
+| [Azure Pipelines](https://learn.microsoft.com/azure/devops/pipelines/) | Parte de Azure DevOps. Funciona con varios repositorios | Empresas que usan Microsoft y Azure |
+| [Bitbucket Pipelines](https://bitbucket.org/product/features/pipelines) | Viene dentro de Bitbucket | Equipos que usan Atlassian (Jira, Bitbucket) |
+| [AWS CodePipeline](https://aws.amazon.com/codepipeline/) | Servicio de AWS para armar el flujo de entrega | Equipos que quieren todo dentro de AWS |
+
+Cómo se comparan:
+
+| Pregunta | Qué considerar |
+|---|---|
+| ¿Dónde vive el código? | Lo más fácil es usar la herramienta de la misma plataforma |
+| ¿Quién la mantiene? | Jenkins lo mantienes tú. Las demás las opera el proveedor |
+| ¿Qué cuesta? | Revisa minutos incluidos y límites en el plan gratuito |
+| ¿Se queda en un solo proveedor? | Un flujo muy ligado a un servicio es más difícil de mover |
+
+Lo que aprendes aquí se traslada: eventos, jobs, pasos, ambientes, secretos y aprobaciones existen en todas, con otros nombres.
+
 ## `npm ci` o `npm install`
 
 `npm install` puede cambiar versiones. `npm ci` instala lo del lock, siempre igual. En pipelines usa `npm ci`.
