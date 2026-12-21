@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-in">
+      <a class="brand" href="index.html">DevOps rápido y fácil</a>
+      <div class="links">
+        <a href="sesion-1.html">Sesión 1</a>
+        <a href="sesion-2.html">Sesión 2</a>
+        <a href="referencias.html">Referencias</a>
+        <a href="https://github.com/mercadoalex/devops-rapido-facil">GitHub</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    {{ content }}
+  </main>
+  <footer class="foot">
+    Mini curso DevOps para front end · <a href="https://github.com/mercadoalex/devops-rapido-facil">Código en GitHub</a>
+  </footer>
+</body>
+</html>

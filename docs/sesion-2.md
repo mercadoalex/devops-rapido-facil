@@ -1,6 +1,8 @@
-# Sesión 2 (4 h): Terraform, e2e, dev y prod
+---
+title: Sesión 2
+---
 
-[Inicio](index.md) · [Sesión 1](sesion-1.md)
+# Sesión 2 (4 h): Terraform, e2e, dev y prod
 
 | Hora | Bloque | Ejercicio | Resultado |
 |---|---|---|---|

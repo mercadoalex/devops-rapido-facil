@@ -1,6 +1,8 @@
-# Sesión 1 (4 h): del código al primer pipeline
+---
+title: Sesión 1
+---
 
-[Inicio](index.md) · [Sesión 2](sesion-2.md)
+# Sesión 1 (4 h): del código al primer pipeline
 
 | Hora | Bloque | Ejercicio | Resultado |
 |---|---|---|---|

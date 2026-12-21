@@ -1,3 +1,8 @@
-title: Mini curso DevOps para front end
+title: DevOps rápido y fácil
 description: Pipelines, pruebas y deploy a dev y prod en AWS
-theme: jekyll-theme-minimal
+lang: es
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

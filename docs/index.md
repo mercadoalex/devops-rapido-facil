@@ -1,24 +1,23 @@
-# Mini curso DevOps para front end
+<div class="hero">
+<span class="tag">Mini curso · 2 × 4 h · hands-on</span>
+<h1>De tu laptop a producción en AWS, solo con GitHub Actions</h1>
+<p class="lead">Aprende a crear pipelines, agregar pruebas y publicar en dev y prod. Para quien ya sabe front end.</p>
+<a class="btn" href="sesion-1.html">Empezar sesión 1</a><a class="btn o" href="#platicas">Ver pláticas</a>
+</div>
 
-Meta: tu app front pasa de tu laptop a **dev** y a **prod** en AWS, sola, con pruebas.
+<div class="flow"><div>Código</div><i>→</i><div>PR</div><i>→</i><div>Pruebas</div><i>→</i><div>Dev</div><i>→</i><div>Aprobar</div><i>→</i><div>Prod</div></div>
 
-```
-código → PR → pruebas → dev → (aprobar) → prod
-```
-
-## Sesiones
-
-| Sesión | Tema | Guía |
-|---|---|---|
-| 1 (4 h) | Git, AWS base, primer pipeline, pruebas | [Sesión 1](sesion-1.md) |
-| 2 (4 h) | Pruebas e2e, deploy a dev, deploy a prod, rollback | [Sesión 2](sesion-2.md) |
+<div class="grid">
+<a class="card" href="sesion-1.html"><small>SESIÓN 1 · 4 H</small><h3>Primer pipeline</h3><ul><li>Git y PR</li><li>AWS a mano</li><li>CI con GitHub Actions</li><li>Lint y pruebas</li></ul></a>
+<a class="card" href="sesion-2.html"><small>SESIÓN 2 · 4 H</small><h3>Dev y prod</h3><ul><li>Terraform</li><li>Pruebas e2e</li><li>Deploy con OIDC</li><li>Aprobación y rollback</li></ul></a>
+</div>
 
 ## Antes de empezar
 
 - Cuenta de GitHub.
 - Cuenta de AWS con un presupuesto de 10 USD y alerta.
 - Node 20 o más nuevo.
-- Una app front que ya haga `npm run build`.
+- Terraform (se usa en la sesión 2).
 - Un asistente de IA (Copilot, Bob, Kiro u otro).
 
 ## Cómo usar la IA
@@ -29,9 +28,11 @@ código → PR → pruebas → dev → (aprobar) → prod
 
 No dejes que la IA decida permisos de AWS sin que tú los leas.
 
-## Pláticas
+<h2 id="platicas">Pláticas</h2>
 
-- [Presentación de DevOps](https://docs.google.com/presentation/d/1OvpJ89hZba-M85yd8S6tfn66c-KrmzwN6zqGcC4HCu4/edit?usp=sharing)
-- [Frontier engineering: ¿ingeniería de frontera?](https://mercadoalex.github.io/frontier-engineering/) ([código](https://github.com/mercadoalex/frontier-engineering))
+<div class="grid">
+<a class="card" href="https://docs.google.com/presentation/d/1OvpJ89hZba-M85yd8S6tfn66c-KrmzwN6zqGcC4HCu4/edit?usp=sharing"><small>PRESENTACIÓN</small><h3>DevOps</h3><p>Las diapositivas de la plática.</p></a>
+<a class="card" href="https://mercadoalex.github.io/frontier-engineering/"><small>PLÁTICA</small><h3>Frontier engineering</h3><p>¿Ingeniería de frontera? ¿Es lo mismo que un Forward Deployed Engineer?</p></a>
+</div>
 
-[Referencias](referencias.md)
+Más enlaces en [Referencias](referencias.html).
