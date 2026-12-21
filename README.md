@@ -3,9 +3,10 @@
 Dos sesiones de 4 horas. GitHub Actions + AWS (S3 + CloudFront).
 
 - Guía publicada: https://mercadoalex.github.io/devops-rapido-facil/
-- Código de la guía: carpeta `docs/`.
+- Ejercicios: https://mercadoalex.github.io/devops-rapido-facil/ejercicios.html
+- Blog: https://medium.com/@alexmarket
+- Código de la guía y los ejercicios: carpeta `docs/`.
 - App de ejemplo (shell + 2 microfrontends): carpeta `app/`.
-- Ejercicios: carpeta `ejercicios/`.
 - Workflows listos para copiar: carpeta `workflows-ejemplo/`.
 
 ## Publicar la guía

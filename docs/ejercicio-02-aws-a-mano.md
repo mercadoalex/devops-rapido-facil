@@ -1,3 +1,7 @@
+---
+title: "02 · AWS a mano (S3 + CloudFront)"
+---
+
 # 02 · AWS a mano (S3 + CloudFront)
 
 **Meta:** publicar la app en AWS sin pipeline, para entender qué va a automatizar el pipeline.
@@ -37,3 +41,6 @@ aws s3 sync dist s3://tienda-dev-tunombre --delete
 
 - El sitio abre desde CloudFront y el carrito funciona.
 - Anotaste: nombre del bucket y **Distribution ID**.
+
+
+[← Todos los ejercicios](ejercicios.html)

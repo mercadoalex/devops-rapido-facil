@@ -9,12 +9,12 @@ Cada bloque tiene una **explicación** (para entender y para explicar a otros) y
 | Hora | Bloque | Explicación | Ejercicio | Resultado |
 |---|---|---|---|---|
 | 0:00–0:15 | Repaso | [Mapa del flujo](tema-mapa-flujo.html) | | CI verde |
-| 0:15–1:00 | Infraestructura como código | [Terraform](tema-terraform.html) | [02b](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/02b-terraform.md) | Dev y prod salen del mismo código |
-| 1:00–1:40 | Pruebas e2e | [Playwright](tema-e2e.html) | [05](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/05-e2e.md) | Un navegador prueba tu app |
-| 1:40–2:30 | OIDC y deploy a dev | [OIDC y dev](tema-oidc-dev.html) | [06](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/06-deploy-dev.md) | Cada merge sube a dev |
+| 0:15–1:00 | Infraestructura como código | [Terraform](tema-terraform.html) | [02b](ejercicio-02b-terraform.html) | Dev y prod salen del mismo código |
+| 1:00–1:40 | Pruebas e2e | [Playwright](tema-e2e.html) | [05](ejercicio-05-e2e.html) | Un navegador prueba tu app |
+| 1:40–2:30 | OIDC y deploy a dev | [OIDC y dev](tema-oidc-dev.html) | [06](ejercicio-06-deploy-dev.html) | Cada merge sube a dev |
 | 2:30–2:45 | Descanso | | | |
-| 2:45–3:30 | Prod con aprobación y rollback | [Prod y rollback](tema-prod-rollback.html) | [07](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/07-prod-rollback.md) | Prod sube tras aprobar |
-| 3:30–4:00 | Rompe, arregla y limpia | [Rompe y limpia](tema-limpieza.html) | [08](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/08-limpieza.md) | Sin recursos que cobren |
+| 2:45–3:30 | Prod con aprobación y rollback | [Prod y rollback](tema-prod-rollback.html) | [07](ejercicio-07-prod-rollback.html) | Prod sube tras aprobar |
+| 3:30–4:00 | Rompe, arregla y limpia | [Rompe y limpia](tema-limpieza.html) | [08](ejercicio-08-limpieza.html) | Sin recursos que cobren |
 
 ## Si falta tiempo
 

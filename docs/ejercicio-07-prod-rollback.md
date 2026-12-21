@@ -1,3 +1,7 @@
+---
+title: "07 · Prod con aprobación y rollback"
+---
+
 # 07 · Prod con aprobación y rollback
 
 **Meta:** publicar en prod solo cuando alguien lo aprueba, y poder volver atrás.
@@ -44,3 +48,6 @@ Los revisores requeridos funcionan en repos públicos. En repos privados necesit
 
 - Prod nunca se publica sin tu aprobación.
 - Hiciste un rollback con un SHA anterior.
+
+
+[← Todos los ejercicios](ejercicios.html)

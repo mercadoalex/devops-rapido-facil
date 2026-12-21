@@ -53,7 +53,7 @@ Pide al alumno que haga la prueba a mano: abrir, clic, mirar el total. Luego dil
 
 ## Ejercicio
 
-[05 · e2e](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/05-e2e.md)
+[05 · e2e](ejercicio-05-e2e.html)
 
 ## Para saber más
 

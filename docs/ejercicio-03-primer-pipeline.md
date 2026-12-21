@@ -1,3 +1,7 @@
+---
+title: "03 · Primer pipeline"
+---
+
 # 03 · Primer pipeline
 
 **Meta:** que cada PR construya la app solo.
@@ -40,3 +44,6 @@ git push -u origin feature/ci
 
 - El PR muestra un check verde de **CI**.
 - Sabes qué hace `npm ci` y por qué no es `npm install`.
+
+
+[← Todos los ejercicios](ejercicios.html)

@@ -58,7 +58,7 @@ Es como un gafete de visitante. No te dan llave del edificio: te dan un gafete p
 
 ## Ejercicio
 
-[06 · Deploy a dev](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/06-deploy-dev.md)
+[06 · Deploy a dev](ejercicio-06-deploy-dev.html)
 
 ## Para saber más
 

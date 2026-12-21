@@ -1,3 +1,7 @@
+---
+title: "05 · Pruebas e2e con Playwright"
+---
+
 # 05 · Pruebas e2e con Playwright
 
 **Meta:** que un navegador de verdad pruebe tu app en cada PR.
@@ -43,3 +47,6 @@ Las pruebas unitarias no vieron el error. La e2e sí. Cada tipo atrapa fallas di
 
 - El PR corre lint, unitarias, build y e2e.
 - Viste una falla que solo la e2e encontró.
+
+
+[← Todos los ejercicios](ejercicios.html)

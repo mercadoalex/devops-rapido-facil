@@ -55,7 +55,7 @@ Es tu `npm run build` de siempre, pero lo ejecuta una máquina limpia. Si funcio
 
 ## Ejercicio
 
-[03 · Primer pipeline](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/03-primer-pipeline.md)
+[03 · Primer pipeline](ejercicio-03-primer-pipeline.html)
 
 ## Para saber más
 

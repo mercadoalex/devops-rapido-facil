@@ -1,3 +1,7 @@
+---
+title: "06 · Deploy automático a dev"
+---
+
 # 06 · Deploy automático a dev
 
 **Meta:** que cada merge a `main` publique en tu sitio dev, sin llaves guardadas.
@@ -94,3 +98,6 @@ cp workflows-ejemplo/deploy-dev.yml .github/workflows/deploy-dev.yml
 
 - Un merge a `main` actualiza dev solo.
 - No hay llaves de AWS en ningún archivo ni secret.
+
+
+[← Todos los ejercicios](ejercicios.html)

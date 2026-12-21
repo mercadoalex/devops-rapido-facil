@@ -1,3 +1,7 @@
+---
+title: "04 · Lint y pruebas unitarias"
+---
+
 # 04 · Lint y pruebas unitarias
 
 **Meta:** que el pipeline se ponga rojo cuando el código está mal.
@@ -36,3 +40,6 @@ it('es 0 con el carrito vacío', () => {
 
 - Viste un PR rojo por una prueba y lo pusiste verde.
 - Agregaste al menos 1 prueba tuya.
+
+
+[← Todos los ejercicios](ejercicios.html)

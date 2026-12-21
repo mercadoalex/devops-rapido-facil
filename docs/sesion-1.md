@@ -9,11 +9,11 @@ Cada bloque tiene una **explicación** (para entender y para explicar a otros) y
 | Hora | Bloque | Explicación | Ejercicio | Resultado |
 |---|---|---|---|---|
 | 0:00–0:20 | Mapa del flujo | [Mapa del flujo](tema-mapa-flujo.html) | | Entiendes cada paso |
-| 0:20–1:00 | Git, ramas y PR | [Git y PR](tema-git-pr.html) | [01](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/01-git-pr.md) | Un PR hecho por ti |
-| 1:00–2:00 | AWS base | [S3 y CloudFront](tema-aws-base.html) | [02](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/02-aws-a-mano.md) | Un sitio en S3 + CloudFront |
+| 0:20–1:00 | Git, ramas y PR | [Git y PR](tema-git-pr.html) | [01](ejercicio-01-git-pr.html) | Un PR hecho por ti |
+| 1:00–2:00 | AWS base | [S3 y CloudFront](tema-aws-base.html) | [02](ejercicio-02-aws-a-mano.html) | Un sitio en S3 + CloudFront |
 | 2:00–2:15 | Descanso | | | |
-| 2:15–3:15 | Primer pipeline | [GitHub Actions](tema-pipeline.html) | [03](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/03-primer-pipeline.md) | Build verde en cada PR |
-| 3:15–4:00 | Lint y pruebas unitarias | [Pruebas](tema-pruebas.html) | [04](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/04-pruebas.md) | El pipeline falla si hay error |
+| 2:15–3:15 | Primer pipeline | [GitHub Actions](tema-pipeline.html) | [03](ejercicio-03-primer-pipeline.html) | Build verde en cada PR |
+| 3:15–4:00 | Lint y pruebas unitarias | [Pruebas](tema-pruebas.html) | [04](ejercicio-04-pruebas.html) | El pipeline falla si hay error |
 
 ## La app
 

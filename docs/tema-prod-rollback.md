@@ -59,7 +59,7 @@ Pregunta: "¿Quién aprueba un cambio a prod en tu trabajo hoy?". Muestra que el
 
 ## Ejercicio
 
-[07 · Prod y rollback](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/07-prod-rollback.md)
+[07 · Prod y rollback](ejercicio-07-prod-rollback.html)
 
 ## Para saber más
 

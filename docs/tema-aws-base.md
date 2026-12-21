@@ -48,7 +48,7 @@ Pregunta: "¿Por qué no abrir el bucket al público?". Deja que el alumno respo
 
 ## Ejercicio
 
-[02 · AWS a mano](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/02-aws-a-mano.md)
+[02 · AWS a mano](ejercicio-02-aws-a-mano.html)
 
 ## Para saber más
 

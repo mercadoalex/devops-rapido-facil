@@ -1,3 +1,7 @@
+---
+title: "02b · Infraestructura como código con Terraform"
+---
+
 # 02b · Infraestructura como código con Terraform
 
 **Complementa el ejercicio 02.** Lo que hiciste con clics ahora lo haces con código.
@@ -101,3 +105,6 @@ Rómpelo: quita una llave `}` de `main.tf` en un PR y mira el check rojo.
 - Dev y prod existen y salieron del mismo código.
 - Entiendes la diferencia entre `plan` y `apply`.
 - El PR de Terraform tiene su check.
+
+
+[← Todos los ejercicios](ejercicios.html)

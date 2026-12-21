@@ -48,7 +48,7 @@ Rompe el código a propósito frente al alumno. Muestra el PR en rojo. Es la for
 
 ## Ejercicio
 
-[04 · Lint y pruebas](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/04-pruebas.md)
+[04 · Lint y pruebas](ejercicio-04-pruebas.html)
 
 ## Para saber más
 

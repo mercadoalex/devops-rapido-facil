@@ -57,7 +57,7 @@ Es una receta contra cocinar a ojo. Con la receta, dos cocineros obtienen el mis
 
 ## Ejercicio
 
-[02b · Terraform](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/02b-terraform.md)
+[02b · Terraform](ejercicio-02b-terraform.html)
 
 ## Para saber más
 

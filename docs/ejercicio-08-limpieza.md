@@ -1,3 +1,7 @@
+---
+title: "08 · Limpieza de AWS"
+---
+
 # 08 · Limpieza de AWS
 
 **Meta:** no pagar por lo que ya no usas.
@@ -35,3 +39,6 @@ Escribe `yes` cuando pregunte. Después sigue con el paso 3. Los pasos 1 y 2 son
 ## Listo cuando
 
 - No queda ninguna distribución, bucket ni rol del curso.
+
+
+[← Todos los ejercicios](ejercicios.html)

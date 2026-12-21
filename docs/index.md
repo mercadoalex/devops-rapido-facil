@@ -37,3 +37,10 @@ No dejes que la IA decida permisos de AWS sin que tú los leas.
 </div>
 
 Más enlaces en [Referencias](referencias.html).
+
+## Sobre el autor y contacto
+
+<div class="grid">
+<a class="card" href="https://medium.com/@alexmarket"><small>BLOG</small><h3>Medium: @alexmarket</h3><p>Artículos sobre DevOps, Kubernetes, AWS y más.</p></a>
+<a class="card" href="https://github.com/mercadoalex"><small>CÓDIGO</small><h3>GitHub: mercadoalex</h3><p>Proyectos y este curso. Para dudas, abre un issue en el repo del curso.</p></a>
+</div>

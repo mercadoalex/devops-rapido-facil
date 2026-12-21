@@ -46,7 +46,7 @@ Una cuenta de nube es como dejar una llave de agua abierta: no hace ruido, pero 
 
 ## Ejercicio
 
-[08 · Limpieza](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/08-limpieza.md)
+[08 · Limpieza](ejercicio-08-limpieza.html)
 
 ## Para saber más
 

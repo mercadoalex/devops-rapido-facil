@@ -1,3 +1,7 @@
+---
+title: "01 · Git y Pull Request"
+---
+
 # 01 · Git y Pull Request
 
 **Meta:** correr la app en tu laptop y cambiarla con un PR.
@@ -46,3 +50,6 @@ git push -u origin feature/nuevo-producto
 
 - Tu PR está fusionado en `main`.
 - Puedes explicar qué hace el shell y qué hace cada microfrontend.
+
+
+[← Todos los ejercicios](ejercicios.html)

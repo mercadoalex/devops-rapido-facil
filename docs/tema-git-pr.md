@@ -49,7 +49,7 @@ Una rama es una copia de trabajo. Si sale mal, la tiras y `main` no sufre. El PR
 
 ## Ejercicio
 
-[01 · Git y PR](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/01-git-pr.md)
+[01 · Git y PR](ejercicio-01-git-pr.html)
 
 ## Para saber más
 
