@@ -4,7 +4,7 @@
 
 **Meta:** crear los sitios dev y prod (S3 + CloudFront) con comandos repetibles.
 
-Tiempo: unos 45 minutos. Si falta tiempo, el ejercicio 02 a mano basta.
+Tiempo: unos 45 minutos, al inicio de la sesión 2. Si falta tiempo, repite el ejercicio 02 a mano para prod.
 
 ## Por qué
 

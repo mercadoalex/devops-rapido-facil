@@ -1,33 +1,33 @@
-# Sesión 2 (4 h): pruebas e2e, dev y prod
+# Sesión 2 (4 h): Terraform, e2e, dev y prod
 
-| Hora | Bloque | Resultado |
-|---|---|---|
-| 0:00–0:30 | Repaso y dudas | CI verde |
-| 0:30–1:15 | Pruebas e2e con Playwright | Un navegador prueba tu app |
-| 1:15–2:15 | Acceso a AWS sin llaves (OIDC) y deploy a dev | Cada merge sube a dev |
-| 2:15–2:30 | Descanso | |
-| 2:30–3:30 | Deploy a prod con aprobación y rollback | Prod sube tras un clic de aprobar |
-| 3:30–4:00 | Rompe y arregla | Sabes qué hacer si falla |
+[Inicio](index.md) · [Sesión 1](sesion-1.md)
 
-## Bloque 2: e2e
+| Hora | Bloque | Ejercicio | Resultado |
+|---|---|---|---|
+| 0:00–0:15 | Repaso | | CI verde |
+| 0:15–1:00 | Infraestructura como código | [02b · Terraform](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/02b-terraform.md) | Dev y prod salen del mismo código |
+| 1:00–1:40 | Pruebas e2e | [05 · e2e](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/05-e2e.md) | Un navegador prueba tu app |
+| 1:40–2:30 | OIDC y deploy a dev | [06 · Deploy a dev](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/06-deploy-dev.md) | Cada merge sube a dev |
+| 2:30–2:45 | Descanso | | |
+| 2:45–3:30 | Prod con aprobación y rollback | [07 · Prod y rollback](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/07-prod-rollback.md) | Prod sube tras aprobar |
+| 3:30–4:00 | Rompe, arregla y limpia | [08 · Limpieza](https://github.com/mercadoalex/devops-rapido-facil/blob/main/ejercicios/08-limpieza.md) | Sin recursos que cobren |
 
-- Ejercicio: `ejercicios/05-e2e.md`
+## Si falta tiempo
 
-## Bloque 3: OIDC y dev
+1. El e2e (05) se puede dejar de tarea.
+2. Terraform (02b) se puede cambiar por repetir el 02 a mano para prod.
 
-- OIDC = GitHub entra a AWS sin guardar llaves.
-- Crea un rol de IAM que solo pueda escribir en tu bucket de dev.
-- Copia `workflows-ejemplo/deploy-dev.yml`.
-- Ejercicio: `ejercicios/06-deploy-dev.md`
+## Workflows de la sesión
 
-## Bloque 4: prod
+| Archivo | Para qué |
+|---|---|
+| [`ci-con-e2e.yml`](https://github.com/mercadoalex/devops-rapido-facil/blob/main/workflows-ejemplo/ci-con-e2e.yml) | CI con prueba e2e |
+| [`terraform-check.yml`](https://github.com/mercadoalex/devops-rapido-facil/blob/main/workflows-ejemplo/terraform-check.yml) | Revisa el código de Terraform |
+| [`deploy-dev.yml`](https://github.com/mercadoalex/devops-rapido-facil/blob/main/workflows-ejemplo/deploy-dev.yml) | Merge a `main` publica en dev |
+| [`deploy-prod.yml`](https://github.com/mercadoalex/devops-rapido-facil/blob/main/workflows-ejemplo/deploy-prod.yml) | Publica en prod tras aprobación |
 
-- En GitHub: Settings → Environments → crea `prod` y pon un revisor.
-- Copia `workflows-ejemplo/deploy-prod.yml`.
-- Rollback: vuelve a correr el workflow con un commit anterior.
-- Ejercicio: `ejercicios/07-prod-rollback.md`
+## Idea clave de OIDC
 
-## Bloque 5: cierre
+GitHub entra a AWS con un pase temporal. No guardas llaves en ningún lado.
 
-- Rompe algo a propósito. Mira el error. Arréglalo.
-- Borra los recursos de AWS al terminar: `ejercicios/08-limpieza.md`
+El código de Terraform está en la carpeta [`terraform/`](https://github.com/mercadoalex/devops-rapido-facil/tree/main/terraform).
